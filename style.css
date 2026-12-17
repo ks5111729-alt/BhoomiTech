@@ -1,0 +1,541 @@
+
+/* BhoomiTech Premium Agriculture Theme */
+
+.stApp {
+    background: #b46a82;
+}
+
+/* Main content */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1250px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #5cae8c 0%,
+        #5ced68 100%
+    );
+}
+
+section[data-testid="stSidebar"] * {
+    color: #bb6c6c;
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: #36b336 !important;
+    font-weight: 700 !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(
+        135deg,
+        #159957,
+        #54df2a
+    );
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: #0B7043;
+    color: white;
+    border: none;
+}
+
+/* Input fields */
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input {
+    border-radius: 9px;
+    border: 1px solid #C8DCCB;
+}
+
+/* Cards and containers */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 14px;
+    border-color: #DCE9DC;
+}
+
+/* Success messages */
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Data tables */
+div[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ===== PREMIUM HOME DASHBOARD ===== */
+
+.hero {
+    background: linear-gradient(120deg, #38cd4a, #27a9b8);
+    padding: 48px 38px;
+    border-radius: 22px;
+    color: white !important;
+    margin-bottom: 30px;
+    box-shadow: 0 12px 30px rgba(15, 80, 48, 0.16);
+}
+
+.hero h1 {
+    color: white !important;
+    font-size: 42px !important;
+    margin-bottom: 8px;
+}
+
+.hero h2 {
+    color: #D6F5DF !important;
+    font-size: 25px !important;
+}
+
+.hero p {
+    color: #F0FFF4 !important;
+    font-size: 16px;
+    max-width: 700px;
+    line-height: 1.7;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    padding: 7px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero-highlight {
+    margin-top: 20px;
+    color: #E4F9E9;
+    font-weight: 600;
+}
+
+.feature-card {
+    background: white;
+    border: 1px solid #DCEBDD;
+    border-radius: 18px;
+    padding: 25px;
+    min-height: 185px;
+    margin-bottom: 18px;
+    box-shadow: 0 5px 18px rgba(22, 75, 43, 0.06);
+    transition: 0.25s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(22, 75, 43, 0.12);
+    border-color: #4ab030;
+}
+
+.feature-card h3 {
+    color: #1fc114 !important;
+    font-size: 21px !important;
+}
+
+.feature-card p {
+    color: #607568;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.card-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.small-feature-card {
+    background: #E8F2E8;
+    border: 1px solid #D5E6D7;
+    border-radius: 15px;
+    padding: 18px;
+    min-height: 125px;
+    margin-bottom: 15px;
+}
+
+.small-feature-card h3 {
+    font-size: 17px !important;
+}
+
+.small-feature-card p {
+    color: #607568;
+    font-size: 13px;
+}
+
+.footer-box {
+    background: #40b435;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.footer-box h3,
+.footer-box p {
+    color: white !important;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .hero {
+        padding: 30px 22px;
+    }
+
+    .hero h1 {
+        font-size: 30px !important;
+    }
+
+    .hero h2 {
+        font-size: 20px !important;
+    }
+}
+
+/* ===== PREMIUM SIDEBAR ===== */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #5adb0f 100%,
+        #51bc13 55%,
+        #be8620 10%
+    );
+    border-right: 1px solid #24583D;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] span {
+    color: #F0FFF4 !important;
+}
+
+/* Sidebar headings */
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+}
+
+/* Sidebar navigation radio buttons */
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background: rgba(0, 160, 247, 0.768);
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    transition: 0.2s ease;
+}
+
+/* Sidebar hover */
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background: rgba(238, 105, 60, 0.15);
+}
+
+/* Sidebar selected option */
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) {
+    background: #21ca11;
+    border: 1px solid #64D69A;
+}
+
+/* Sidebar divider */
+section[data-testid="stSidebar"] hr {
+    border-color: #0fd60b;
+}
+
+/* ===== ALL PAGES PREMIUM DESIGN ===== */
+
+/* Section headings */
+h1, h2, h3 {
+    letter-spacing: -0.3px;
+}
+
+/* Buttons */
+.stButton > button {
+    box-shadow: 0 4px 10px rgba(147, 231, 64, 0.155);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 15px rgba(110, 241, 58, 0.22);
+}
+
+/* Input fields */
+.stTextInput input:focus,
+.stTextArea textarea:focus,
+.stNumberInput input:focus {
+    border-color: #15c608;
+    box-shadow: 0 0 0 2px rgba(88, 219, 154, 0.12);
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab"] {
+    color: #3fdc1c;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #0ee924 !important;
+}
+
+/* Metrics */
+[data-testid="stMetric"] {
+    background: rgb(87, 208, 66);
+    border: 1px solid #64d52b;
+    padding: 16px;
+    border-radius: 14px;
+}
+
+/* Expander */
+.streamlit-expanderHeader {
+    background: #E8F2E8;
+    border-radius: 10px;
+}
+
+/* Images */
+.stImage img {
+    border-radius: 14px;
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+.stApp {
+    background: #F0F7F0 !important;
+}
+
+/* ===== NEW PREMIUM HERO BANNER ===== */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #477D5A 0%,
+        #76B88A 100%
+    ) !important;
+
+    padding: 55px 40px;
+    border-radius: 24px;
+    color: white;
+    margin-bottom: 32px;
+    box-shadow: 0 12px 28px rgba(71, 125, 90, 0.18);
+}
+
+.hero h1 {
+    color: #FFFFFF !important;
+    font-size: 42px !important;
+}
+
+.hero h2 {
+    color: #F0FFF2 !important;
+    font-size: 25px !important;
+}
+
+.hero p {
+    color: #FFFFFF !important;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.hero-tag {
+    background: rgba(255,255,255,0.20);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.hero-highlight {
+    color: #FFF2C7;
+    font-weight: 700;
+}
+
+/* ===== PREMIUM FEATURE CARDS ===== */
+
+.feature-card {
+    background: #FFFFFF !important;
+    border: 1px solid #D5E8D7;
+    border-radius: 20px;
+    padding: 28px;
+    min-height: 190px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 20px rgba(71,125,90,0.09);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(117, 225, 101, 0.18);
+    border-color: #5ca93b;
+}
+
+.feature-card h3 {
+    color: #52f63c !important;
+    font-size: 21px !important;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #9ee2b3 !important;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.card-icon {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+/* Smaller feature cards */
+
+.small-feature-card {
+    background: linear-gradient(
+        135deg,
+        #E5F0E3,
+        #F5F8F1
+    ) !important;
+    border: 1px solid #D5E8D7;
+    border-radius: 17px;
+    padding: 22px;
+    min-height: 135px;
+    margin-bottom: 18px;
+}
+
+.small-feature-card h3 {
+    color: #62ebcd !important;
+    font-size: 17px !important;
+}
+
+.small-feature-card p {
+    color: #84f04a !important;
+}
+
+/* ===== PREMIUM LIGHT GREEN SIDEBAR ===== */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #5ff34f,
+        #ff6a45
+    ) !important;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background: rgba(129, 216, 48, 0.08);
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 7px;
+    transition: 0.2s ease;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background: rgba(243, 76, 76, 0.2);
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) {
+    background: #72ec7a;
+    border: 1px solid #DDF3E4;
+}
+
+/* ===== PREMIUM INPUT FIELDS ===== */
+
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input {
+    border: 1px solid #C9DEC9 !important;
+    border-radius: 11px !important;
+    background: #FFFFFF !important;
+}
+
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 11px;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: #76B88A !important;
+    box-shadow: 0 0 0 2px rgba(118,184,138,0.15);
+}
+
+/* ===== METRICS AND ALERTS ===== */
+
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid #D5E8D7;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(121, 228, 159, 0.06);
+}
+
+[data-testid="stAlert"] {
+    border-radius: 13px;
+    border: 1px solid #D5E8D7;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #5dd64a !important;
+    border-bottom-color: #76B88A !important;
+}
+
+/* ===== PREMIUM FOOTER ===== */
+
+.footer-box {
+    background: linear-gradient(
+        120deg,
+        #6bdb65,
+        #5f9cca
+    ) !important;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 35px;
+    box-shadow: 0 8px 20px rgba(121, 143, 251, 0.15);
+}
+
+.footer-box h3,
+.footer-box p {
+    color: #FFFFFF !important;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 28px 20px !important;
+    }
+
+    .hero h1 {
+        font-size: 29px !important;
+    }
+
+    .hero h2 {
+        font-size: 20px !important;
+    }
+
+    .feature-card {
+        padding: 20px;
+        min-height: auto;
+    }
+
+    .small-feature-card {
+        min-height: auto;
+    }
+
+    .block-container {
+        padding-top: 1rem;
+    }
+}
