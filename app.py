@@ -8,13 +8,33 @@ from weather import get_weather
 from crop_recommendation import recommend_crop
 from voice_assistant import listen_hindi, speak_hindi, get_voice_response
 from farmer_history import save_history, get_history
+from farming_expert import get_farming_answer
+from marketplace import show_marketplace
+from profit_calculator import show_profit_calculator
+from government_schemes import show_government_schemes
+from crop_calendar import show_crop_calendar
+from fertilizer_calculator import show_fertilizer_calculator
+from mandi_prices import show_mandi_prices
+from farm_finance import show_farm_finance
+from language_assistant import show_language_assistant
+from pathlib import Path
 
 st.set_page_config(
     page_title="BhoomiTech | Smart Agriculture",
     page_icon="🌿",
     layout="wide"
 )
+# Load BhoomiTech Custom CSS
 
+css_file = Path(__file__).parent / "style.css"
+
+with open(css_file, "r", encoding="utf-8") as file:
+    css = file.read()
+
+st.markdown(
+    f"<style>{css}</style>",
+    unsafe_allow_html=True
+)
 # Load AI model
 @st.cache_resource
 def load_ai():
@@ -151,7 +171,11 @@ st.sidebar.markdown("---")
 
 page = st.sidebar.radio(
     "NAVIGATION",
-["Home", "Disease Detection", "Weather Intelligence", "Crop Recommendation", "Hindi Voice Assistant","Farmer History", "About"]
+["Home", "Disease Detection", "Weather Intelligence", "Crop Recommendation", "Hindi Voice Assistant","AI Farming Expert","Direct Marketplace","Farming Profit Calculator","Government Schemes","Crop Calendar",
+"Fertilizer Calculator",
+"Mandi Prices",
+"Farm Finance",
+"Multilingual Assistant","Farmer History", "About"]
 )
 
 st.sidebar.markdown("---")
@@ -159,64 +183,120 @@ st.sidebar.success("AI Model Connected")
 
 
 # HOME PAGE
+
 if page == "Home":
 
     st.markdown("""
     <div class="hero">
-        <h1>Smart Farming. Better Future. 🌱</h1>
+        <div class="hero-tag">🌿 SMART AGRICULTURE PLATFORM</div>
+        <h1>Welcome to BhoomiTech</h1>
+        <h2>Smart Farming. Better Future.</h2>
         <p>
-        Welcome to BhoomiTech — an intelligent agriculture
-        platform powered by Artificial Intelligence.
+            Empowering farmers with Artificial Intelligence,
+            smart technology and agricultural information.
         </p>
+        <div class="hero-highlight">
+            🌱 Technology for Farmers | Innovation for Agriculture
+        </div>
     </div>
     """, unsafe_allow_html=True)
 
-    st.markdown("## Explore BhoomiTech")
+    st.write("")
+
+    st.markdown("## 🌾 Your Smart Farming Dashboard")
+    st.caption("Explore intelligent tools for better farming decisions.")
 
     col1, col2 = st.columns(2)
 
     with col1:
         st.markdown("""
         <div class="feature-card">
-            <h3>🔬 AI Disease Detection</h3>
-            <p>Upload a plant leaf image and identify
-            possible crop diseases using AI.</p>
+            <div class="card-icon">🔬</div>
+            <h3>AI Disease Detection</h3>
+            <p>Analyze supported plant leaf images and
+            identify possible crop diseases.</p>
         </div>
         """, unsafe_allow_html=True)
 
     with col2:
         st.markdown("""
         <div class="feature-card">
-            <h3>🌦️ Weather Intelligence</h3>
-            <p>Explore weather insights to support
-            smarter agricultural decisions.</p>
+            <div class="card-icon">🌦️</div>
+            <h3>Weather Intelligence</h3>
+            <p>Check weather information to support
+            smarter farming decisions.</p>
         </div>
         """, unsafe_allow_html=True)
-
-    st.write("")
 
     col3, col4 = st.columns(2)
 
     with col3:
         st.markdown("""
         <div class="feature-card">
-            <h3>🌾 Crop Intelligence</h3>
-            <p>Build better crop management decisions
-            with intelligent technology.</p>
+            <div class="card-icon">🌱</div>
+            <h3>AI Farming Expert</h3>
+            <p>Get agriculture guidance and answers
+            to common farming questions.</p>
         </div>
         """, unsafe_allow_html=True)
 
     with col4:
         st.markdown("""
         <div class="feature-card">
-            <h3>🌱 Soil Insights</h3>
-            <p>Explore smart soil and farming
-            information in one platform.</p>
+            <div class="card-icon">🛒</div>
+            <h3>Direct Marketplace</h3>
+            <p>Connect farmers and buyers for
+            direct agricultural selling.</p>
         </div>
         """, unsafe_allow_html=True)
 
     st.write("")
-    st.info("Select Disease Detection from the sidebar to scan a plant leaf.")
+
+    st.markdown("## 🚀 More Smart Agriculture Tools")
+
+    col5, col6, col7 = st.columns(3)
+
+    with col5:
+        st.markdown("""
+        <div class="small-feature-card">
+            <h3>💰 Profit Calculator</h3>
+            <p>Estimate farming income and expenses.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    with col6:
+        st.markdown("""
+        <div class="small-feature-card">
+            <h3>📅 Crop Calendar</h3>
+            <p>Explore crop seasons and growth stages.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    with col7:
+        st.markdown("""
+        <div class="small-feature-card">
+            <h3>🏛️ Government Schemes</h3>
+            <p>Explore useful farmer welfare schemes.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    st.write("")
+
+    st.info(
+        "💡 Select any feature from the sidebar to explore "
+        "BhoomiTech's agriculture tools."
+    )
+
+    st.markdown("""
+    <div class="footer-box">
+        <h3>🌿 BhoomiTech</h3>
+        <p>Smart Agriculture • Artificial Intelligence • Better Future</p>
+    </div>
+    """, unsafe_allow_html=True)
+
+
+# DISEASE DETECTION
+
 
 
 # DISEASE DETECTION
@@ -626,6 +706,78 @@ elif page == "About":
     </div>
     """, unsafe_allow_html=True)
 
+
+
+
+
+elif page == "AI Farming Expert":
+    st.title("🌱 BhoomiTech AI Farming Expert")
+
+    st.write(
+        "खेती से जुड़े सवाल पूछें और हिंदी में सलाह प्राप्त करें।"
+    )
+
+    crop = st.text_input("फसल का नाम")
+
+    location = st.text_input("आपका जिला या शहर")
+
+    stage = st.selectbox(
+        "फसल की अवस्था",
+        [
+            "बुवाई",
+            "बढ़ने की अवस्था",
+            "फूल आने की अवस्था",
+            "फल आने की अवस्था",
+            "कटाई"
+        ]
+    )
+
+    question = st.text_area(
+        "अपना खेती से जुड़ा सवाल लिखें"
+    )
+
+    if st.button("AI से जवाब प्राप्त करें"):
+
+        if not question.strip():
+            st.warning("कृपया अपना सवाल लिखें।")
+
+        else:
+            with st.spinner("जवाब तैयार हो रहा है..."):
+
+                answer = get_farming_answer(
+                    question,
+                    crop,
+                    location,
+                    stage
+                )
+
+            st.markdown("### 🌿 BhoomiTech का जवाब")
+            st.markdown(answer)
+
+
+
+elif page == "Direct Marketplace":
+    show_marketplace()
+
+elif page == "Farming Profit Calculator":
+    show_profit_calculator()
+
+elif page == "Government Schemes":
+    show_government_schemes()  
+elif page == "Crop Calendar":
+    show_crop_calendar()
+
+elif page == "Fertilizer Calculator":
+    show_fertilizer_calculator()
+
+elif page == "Mandi Prices":
+    show_mandi_prices()
+
+elif page == "Farm Finance":
+    show_farm_finance()
+
+elif page == "Multilingual Assistant":
+    show_language_assistant()      
 st.markdown("""
 <div style="text-align:center; padding:30px; color:#63796A;">
     🌿 BhoomiTech AI | Smart Agriculture for Tomorrow
